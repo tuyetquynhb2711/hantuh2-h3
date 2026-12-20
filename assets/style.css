@@ -285,12 +285,15 @@ main {
   gap: 4px;
   flex: 0 0 auto;
 }
+/* Always a bright paper swatch (never the dark-mode background) so the
+   ink-brush strokes stay legible regardless of page theme. */
 .stroke-box {
   position: relative;
   width: 72px; height: 72px;
-  background: var(--paper-2);
-  border: 1px solid var(--line);
+  background: #fbf6e8;
+  border: 1px solid #d9c79c;
   border-radius: 10px;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.03);
 }
 /* static glyph shown until (or instead of, if offline) the animated strokes load */
 .stroke-fallback {
@@ -302,7 +305,7 @@ main {
   font-family: "Noto Serif SC", serif;
   font-size: 46px;
   font-weight: 700;
-  color: var(--ink);
+  color: #2b2420;
   line-height: 1;
 }
 .stroke-target { position: relative; width: 72px; height: 72px; opacity: 0; }
